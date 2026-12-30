@@ -51,9 +51,7 @@ A marca ocupa a tela e o Ø mostra projetos do acervo. A busca vem logo abaixo, 
 
 ### Busca por descrição e por cor
 
-Escreva como você falaria: "loja escura", "rodapé laranja", "preços minimalista". A busca separa a parte do site, a cor, o clima e o tipo de projeto, em português ou inglês.
-
-A busca por cor aceita qualquer tom e traz primeiro as telas que mais usam aquela cor.
+Descreva a tela que procura, em português ou inglês, ou escolha uma cor. O ØJE busca por parte do site, cor, clima e tipo de projeto.
 
 <p align="center"><a href="videos/02-busca.mp4"><img src="previas/02-busca.webp" width="720" alt="Busca por descrição e depois por cor"></a><br><br><a href="videos/02-busca.mp4"><picture><source media="(prefers-color-scheme: dark)" srcset="botoes/som-escuro.png"><img src="botoes/som-claro.png" height="26" alt="Assistir com som"></picture></a></p>
 
